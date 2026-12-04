@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:09:20.409Z",
+  "updatedAt": "2026-12-04T06:07:17.172Z",
   "regions": [
     "africa-south1",
     "asia-east1",
@@ -160,9 +160,9 @@
           "cud3yr": 0.239098
         },
         "us-central1": {
-          "onDemand": 0.6396,
-          "cud1yr": 0.4797,
-          "cud3yr": 0.307008
+          "onDemand": 0.5812,
+          "cud1yr": 0.4359,
+          "cud3yr": 0.278976
         },
         "australia-southeast2": {
           "onDemand": 0.40476,
@@ -404,9 +404,9 @@
           "cud3yr": 0.478195
         },
         "us-central1": {
-          "onDemand": 1.2792,
-          "cud1yr": 0.9594,
-          "cud3yr": 0.614016
+          "onDemand": 1.1624,
+          "cud1yr": 0.8718,
+          "cud3yr": 0.557952
         },
         "australia-southeast2": {
           "onDemand": 0.80952,
@@ -648,9 +648,9 @@
           "cud3yr": 0.95639
         },
         "us-central1": {
-          "onDemand": 2.5584,
-          "cud1yr": 1.9188,
-          "cud3yr": 1.228032
+          "onDemand": 2.3248,
+          "cud1yr": 1.7436,
+          "cud3yr": 1.115904
         },
         "australia-southeast2": {
           "onDemand": 1.61904,
@@ -892,9 +892,9 @@
           "cud3yr": 1.912781
         },
         "us-central1": {
-          "onDemand": 5.1168,
-          "cud1yr": 3.8376,
-          "cud3yr": 2.456064
+          "onDemand": 4.6496,
+          "cud1yr": 3.4872,
+          "cud3yr": 2.231808
         },
         "australia-southeast2": {
           "onDemand": 3.23808,
@@ -1136,9 +1136,9 @@
           "cud3yr": 3.825562
         },
         "us-central1": {
-          "onDemand": 10.2336,
-          "cud1yr": 7.6752,
-          "cud3yr": 4.912128
+          "onDemand": 9.2992,
+          "cud1yr": 6.9744,
+          "cud3yr": 4.463616
         },
         "australia-southeast2": {
           "onDemand": 6.47616,
@@ -1380,9 +1380,9 @@
           "cud3yr": 7.651123
         },
         "us-central1": {
-          "onDemand": 20.4672,
-          "cud1yr": 15.3504,
-          "cud3yr": 9.824256
+          "onDemand": 18.5984,
+          "cud1yr": 13.9488,
+          "cud3yr": 8.927232
         },
         "australia-southeast2": {
           "onDemand": 12.95232,
@@ -1624,9 +1624,9 @@
           "cud3yr": 11.476685
         },
         "us-central1": {
-          "onDemand": 30.7008,
-          "cud1yr": 23.0256,
-          "cud3yr": 14.736384
+          "onDemand": 27.8976,
+          "cud1yr": 20.9232,
+          "cud3yr": 13.390848
         },
         "australia-southeast2": {
           "onDemand": 19.42848,
@@ -1868,9 +1868,9 @@
           "cud3yr": 13.92599
         },
         "us-central1": {
-          "onDemand": 37.6384,
-          "cud1yr": 28.2288,
-          "cud3yr": 18.066432
+          "onDemand": 34.2048,
+          "cud1yr": 25.6536,
+          "cud3yr": 16.418304
         },
         "australia-southeast2": {
           "onDemand": 23.57504,
@@ -2112,9 +2112,9 @@
           "cud3yr": 0.119549
         },
         "us-central1": {
-          "onDemand": 0.3198,
-          "cud1yr": 0.23985,
-          "cud3yr": 0.153504
+          "onDemand": 0.2906,
+          "cud1yr": 0.21795,
+          "cud3yr": 0.139488
         },
         "australia-southeast2": {
           "onDemand": 0.20238,
@@ -2356,9 +2356,9 @@
           "cud3yr": 0.239098
         },
         "us-central1": {
-          "onDemand": 0.6396,
-          "cud1yr": 0.4797,
-          "cud3yr": 0.307008
+          "onDemand": 0.5812,
+          "cud1yr": 0.4359,
+          "cud3yr": 0.278976
         },
         "australia-southeast2": {
           "onDemand": 0.40476,
@@ -2600,9 +2600,9 @@
           "cud3yr": 0.478195
         },
         "us-central1": {
-          "onDemand": 1.2792,
-          "cud1yr": 0.9594,
-          "cud3yr": 0.614016
+          "onDemand": 1.1624,
+          "cud1yr": 0.8718,
+          "cud3yr": 0.557952
         },
         "australia-southeast2": {
           "onDemand": 0.80952,
@@ -2844,9 +2844,9 @@
           "cud3yr": 0.95639
         },
         "us-central1": {
-          "onDemand": 2.5584,
-          "cud1yr": 1.9188,
-          "cud3yr": 1.228032
+          "onDemand": 2.3248,
+          "cud1yr": 1.7436,
+          "cud3yr": 1.115904
         },
         "australia-southeast2": {
           "onDemand": 1.61904,
@@ -3088,9 +3088,9 @@
           "cud3yr": 1.912781
         },
         "us-central1": {
-          "onDemand": 5.1168,
-          "cud1yr": 3.8376,
-          "cud3yr": 2.456064
+          "onDemand": 4.6496,
+          "cud1yr": 3.4872,
+          "cud3yr": 2.231808
         },
         "australia-southeast2": {
           "onDemand": 3.23808,
@@ -3332,9 +3332,9 @@
           "cud3yr": 3.825562
         },
         "us-central1": {
-          "onDemand": 10.2336,
-          "cud1yr": 7.6752,
-          "cud3yr": 4.912128
+          "onDemand": 9.2992,
+          "cud1yr": 6.9744,
+          "cud3yr": 4.463616
         },
         "australia-southeast2": {
           "onDemand": 6.47616,
@@ -3576,9 +3576,9 @@
           "cud3yr": 5.738342
         },
         "us-central1": {
-          "onDemand": 15.3504,
-          "cud1yr": 11.5128,
-          "cud3yr": 7.368192
+          "onDemand": 13.9488,
+          "cud1yr": 10.4616,
+          "cud3yr": 6.695424
         },
         "australia-southeast2": {
           "onDemand": 9.71424,
@@ -3820,9 +3820,9 @@
           "cud3yr": 7.651123
         },
         "us-central1": {
-          "onDemand": 20.4672,
-          "cud1yr": 15.3504,
-          "cud3yr": 9.824256
+          "onDemand": 18.5984,
+          "cud1yr": 13.9488,
+          "cud3yr": 8.927232
         },
         "australia-southeast2": {
           "onDemand": 12.95232,
@@ -4064,9 +4064,9 @@
           "cud3yr": 8.607514
         },
         "us-central1": {
-          "onDemand": 23.0256,
-          "cud1yr": 17.2692,
-          "cud3yr": 11.052288
+          "onDemand": 20.9232,
+          "cud1yr": 15.6924,
+          "cud3yr": 10.043136
         },
         "australia-southeast2": {
           "onDemand": 14.57136,
