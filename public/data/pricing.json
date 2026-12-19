@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:06:39.853Z",
+  "updatedAt": "2026-12-19T06:05:48.364Z",
   "regions": [
     "africa-south1",
     "asia-east1",
@@ -188076,6 +188076,18 @@
           "windowsCud1yr": 0.074622,
           "windowsCud3yr": 0.065515
         },
+        "asia-east1": {
+          "linuxOnDemand": 0.044579,
+          "linuxSud": 0.044579,
+          "linuxPreemptible": 0.017832,
+          "linuxCud1yr": 0.029424,
+          "linuxCud3yr": 0.020063,
+          "windowsOnDemand": 0.090579,
+          "windowsSud": 0.090579,
+          "windowsPreemptible": 0.063832,
+          "windowsCud1yr": 0.075424,
+          "windowsCud3yr": 0.066063
+        },
         "us-west1": {
           "linuxOnDemand": 0.0385,
           "linuxSud": 0.0385,
@@ -188273,6 +188285,18 @@
           "windowsPreemptible": 0.12669,
           "windowsCud1yr": 0.149243,
           "windowsCud3yr": 0.131031
+        },
+        "asia-east1": {
+          "linuxOnDemand": 0.089158,
+          "linuxSud": 0.089158,
+          "linuxPreemptible": 0.035663,
+          "linuxCud1yr": 0.058849,
+          "linuxCud3yr": 0.040126,
+          "windowsOnDemand": 0.181158,
+          "windowsSud": 0.181158,
+          "windowsPreemptible": 0.127663,
+          "windowsCud1yr": 0.150849,
+          "windowsCud3yr": 0.132126
         },
         "us-west1": {
           "linuxOnDemand": 0.077,
@@ -188472,6 +188496,18 @@
           "windowsCud1yr": 0.298487,
           "windowsCud3yr": 0.262061
         },
+        "asia-east1": {
+          "linuxOnDemand": 0.178317,
+          "linuxSud": 0.178317,
+          "linuxPreemptible": 0.071326,
+          "linuxCud1yr": 0.117698,
+          "linuxCud3yr": 0.080252,
+          "windowsOnDemand": 0.362317,
+          "windowsSud": 0.362317,
+          "windowsPreemptible": 0.255326,
+          "windowsCud1yr": 0.301698,
+          "windowsCud3yr": 0.264252
+        },
         "us-west1": {
           "linuxOnDemand": 0.154,
           "linuxSud": 0.154,
@@ -188669,6 +188705,18 @@
           "windowsPreemptible": 0.506762,
           "windowsCud1yr": 0.596974,
           "windowsCud3yr": 0.524122
+        },
+        "asia-east1": {
+          "linuxOnDemand": 0.356634,
+          "linuxSud": 0.356634,
+          "linuxPreemptible": 0.142653,
+          "linuxCud1yr": 0.235395,
+          "linuxCud3yr": 0.160505,
+          "windowsOnDemand": 0.724634,
+          "windowsSud": 0.724634,
+          "windowsPreemptible": 0.510653,
+          "windowsCud1yr": 0.603395,
+          "windowsCud3yr": 0.528505
         },
         "us-west1": {
           "linuxOnDemand": 0.308,
@@ -188868,6 +188916,18 @@
           "windowsCud1yr": 1.193947,
           "windowsCud3yr": 1.048245
         },
+        "asia-east1": {
+          "linuxOnDemand": 0.713267,
+          "linuxSud": 0.713267,
+          "linuxPreemptible": 0.285306,
+          "linuxCud1yr": 0.47079,
+          "linuxCud3yr": 0.32101,
+          "windowsOnDemand": 1.449267,
+          "windowsSud": 1.449267,
+          "windowsPreemptible": 1.021306,
+          "windowsCud1yr": 1.20679,
+          "windowsCud3yr": 1.05701
+        },
         "us-west1": {
           "linuxOnDemand": 0.616,
           "linuxSud": 0.616,
@@ -189065,6 +189125,18 @@
           "windowsPreemptible": 2.027046,
           "windowsCud1yr": 2.387894,
           "windowsCud3yr": 2.09649
+        },
+        "asia-east1": {
+          "linuxOnDemand": 1.426534,
+          "linuxSud": 1.426534,
+          "linuxPreemptible": 0.570611,
+          "linuxCud1yr": 0.941581,
+          "linuxCud3yr": 0.642019,
+          "windowsOnDemand": 2.898534,
+          "windowsSud": 2.898534,
+          "windowsPreemptible": 2.042611,
+          "windowsCud1yr": 2.413581,
+          "windowsCud3yr": 2.114019
         },
         "us-west1": {
           "linuxOnDemand": 1.232,
@@ -189264,6 +189336,18 @@
           "windowsCud1yr": 3.581842,
           "windowsCud3yr": 3.144734
         },
+        "asia-east1": {
+          "linuxOnDemand": 2.139802,
+          "linuxSud": 2.139802,
+          "linuxPreemptible": 0.855917,
+          "linuxCud1yr": 1.412371,
+          "linuxCud3yr": 0.963029,
+          "windowsOnDemand": 4.347802,
+          "windowsSud": 4.347802,
+          "windowsPreemptible": 3.063917,
+          "windowsCud1yr": 3.620371,
+          "windowsCud3yr": 3.171029
+        },
         "us-west1": {
           "linuxOnDemand": 1.848,
           "linuxSud": 1.848,
@@ -189461,6 +189545,18 @@
           "windowsPreemptible": 4.054093,
           "windowsCud1yr": 4.775789,
           "windowsCud3yr": 4.192979
+        },
+        "asia-east1": {
+          "linuxOnDemand": 2.853069,
+          "linuxSud": 2.853069,
+          "linuxPreemptible": 1.141222,
+          "linuxCud1yr": 1.883162,
+          "linuxCud3yr": 1.284038,
+          "windowsOnDemand": 5.797069,
+          "windowsSud": 5.797069,
+          "windowsPreemptible": 4.085222,
+          "windowsCud1yr": 4.827162,
+          "windowsCud3yr": 4.228038
         },
         "us-west1": {
           "linuxOnDemand": 2.464,
@@ -189660,6 +189756,18 @@
           "windowsCud1yr": 0.070146,
           "windowsCud3yr": 0.062463
         },
+        "asia-east1": {
+          "linuxOnDemand": 0.037609,
+          "linuxSud": 0.037609,
+          "linuxPreemptible": 0.015043,
+          "linuxCud1yr": 0.024823,
+          "linuxCud3yr": 0.016925,
+          "windowsOnDemand": 0.083609,
+          "windowsSud": 0.083609,
+          "windowsPreemptible": 0.061043,
+          "windowsCud1yr": 0.070823,
+          "windowsCud3yr": 0.062925
+        },
         "us-west1": {
           "linuxOnDemand": 0.03248,
           "linuxSud": 0.03248,
@@ -189857,6 +189965,18 @@
           "windowsPreemptible": 0.121266,
           "windowsCud1yr": 0.140291,
           "windowsCud3yr": 0.124926
+        },
+        "asia-east1": {
+          "linuxOnDemand": 0.075217,
+          "linuxSud": 0.075217,
+          "linuxPreemptible": 0.030087,
+          "linuxCud1yr": 0.049646,
+          "linuxCud3yr": 0.03385,
+          "windowsOnDemand": 0.167217,
+          "windowsSud": 0.167217,
+          "windowsPreemptible": 0.122087,
+          "windowsCud1yr": 0.141646,
+          "windowsCud3yr": 0.12585
         },
         "us-west1": {
           "linuxOnDemand": 0.06496,
@@ -190056,6 +190176,18 @@
           "windowsCud1yr": 0.280583,
           "windowsCud3yr": 0.249852
         },
+        "asia-east1": {
+          "linuxOnDemand": 0.150434,
+          "linuxSud": 0.150434,
+          "linuxPreemptible": 0.060174,
+          "linuxCud1yr": 0.099292,
+          "linuxCud3yr": 0.0677,
+          "windowsOnDemand": 0.334434,
+          "windowsSud": 0.334434,
+          "windowsPreemptible": 0.244174,
+          "windowsCud1yr": 0.283292,
+          "windowsCud3yr": 0.2517
+        },
         "us-west1": {
           "linuxOnDemand": 0.12992,
           "linuxSud": 0.12992,
@@ -190253,6 +190385,18 @@
           "windowsPreemptible": 0.485064,
           "windowsCud1yr": 0.561166,
           "windowsCud3yr": 0.499705
+        },
+        "asia-east1": {
+          "linuxOnDemand": 0.300869,
+          "linuxSud": 0.300869,
+          "linuxPreemptible": 0.120347,
+          "linuxCud1yr": 0.198584,
+          "linuxCud3yr": 0.135401,
+          "windowsOnDemand": 0.668869,
+          "windowsSud": 0.668869,
+          "windowsPreemptible": 0.488347,
+          "windowsCud1yr": 0.566584,
+          "windowsCud3yr": 0.503401
         },
         "us-west1": {
           "linuxOnDemand": 0.25984,
@@ -190452,6 +190596,18 @@
           "windowsCud1yr": 1.122331,
           "windowsCud3yr": 0.99941
         },
+        "asia-east1": {
+          "linuxOnDemand": 0.601738,
+          "linuxSud": 0.601738,
+          "linuxPreemptible": 0.240694,
+          "linuxCud1yr": 0.397168,
+          "linuxCud3yr": 0.270802,
+          "windowsOnDemand": 1.337738,
+          "windowsSud": 1.337738,
+          "windowsPreemptible": 0.976694,
+          "windowsCud1yr": 1.133168,
+          "windowsCud3yr": 1.006802
+        },
         "us-west1": {
           "linuxOnDemand": 0.51968,
           "linuxSud": 0.51968,
@@ -190649,6 +190805,18 @@
           "windowsPreemptible": 1.940256,
           "windowsCud1yr": 2.244662,
           "windowsCud3yr": 1.998819
+        },
+        "asia-east1": {
+          "linuxOnDemand": 1.203475,
+          "linuxSud": 1.203475,
+          "linuxPreemptible": 0.481389,
+          "linuxCud1yr": 0.794336,
+          "linuxCud3yr": 0.541603,
+          "windowsOnDemand": 2.675475,
+          "windowsSud": 2.675475,
+          "windowsPreemptible": 1.953389,
+          "windowsCud1yr": 2.266336,
+          "windowsCud3yr": 2.013603
         },
         "us-west1": {
           "linuxOnDemand": 1.03936,
@@ -190848,6 +191016,18 @@
           "windowsCud1yr": 3.366994,
           "windowsCud3yr": 2.998229
         },
+        "asia-east1": {
+          "linuxOnDemand": 1.805213,
+          "linuxSud": 1.805213,
+          "linuxPreemptible": 0.722083,
+          "linuxCud1yr": 1.191504,
+          "linuxCud3yr": 0.812405,
+          "windowsOnDemand": 4.013213,
+          "windowsSud": 4.013213,
+          "windowsPreemptible": 2.930083,
+          "windowsCud1yr": 3.399504,
+          "windowsCud3yr": 3.020405
+        },
         "us-west1": {
           "linuxOnDemand": 1.55904,
           "linuxSud": 1.55904,
@@ -191045,6 +191225,18 @@
           "windowsPreemptible": 3.880512,
           "windowsCud1yr": 4.489325,
           "windowsCud3yr": 3.997638
+        },
+        "asia-east1": {
+          "linuxOnDemand": 2.40695,
+          "linuxSud": 2.40695,
+          "linuxPreemptible": 0.962778,
+          "linuxCud1yr": 1.588672,
+          "linuxCud3yr": 1.083206,
+          "windowsOnDemand": 5.35095,
+          "windowsSud": 5.35095,
+          "windowsPreemptible": 3.906778,
+          "windowsCud1yr": 4.532672,
+          "windowsCud3yr": 4.027206
         },
         "us-west1": {
           "linuxOnDemand": 2.07872,
@@ -191244,6 +191436,18 @@
           "windowsCud1yr": 0.083574,
           "windowsCud3yr": 0.07162
         },
+        "asia-east1": {
+          "linuxOnDemand": 0.05852,
+          "linuxSud": 0.05852,
+          "linuxPreemptible": 0.023408,
+          "linuxCud1yr": 0.038627,
+          "linuxCud3yr": 0.026339,
+          "windowsOnDemand": 0.10452,
+          "windowsSud": 0.10452,
+          "windowsPreemptible": 0.069408,
+          "windowsCud1yr": 0.084627,
+          "windowsCud3yr": 0.072339
+        },
         "us-west1": {
           "linuxOnDemand": 0.05054,
           "linuxSud": 0.05054,
@@ -191441,6 +191645,18 @@
           "windowsPreemptible": 0.137539,
           "windowsCud1yr": 0.167147,
           "windowsCud3yr": 0.143239
+        },
+        "asia-east1": {
+          "linuxOnDemand": 0.117041,
+          "linuxSud": 0.117041,
+          "linuxPreemptible": 0.046816,
+          "linuxCud1yr": 0.077254,
+          "linuxCud3yr": 0.052678,
+          "windowsOnDemand": 0.209041,
+          "windowsSud": 0.209041,
+          "windowsPreemptible": 0.138816,
+          "windowsCud1yr": 0.169254,
+          "windowsCud3yr": 0.144678
         },
         "us-west1": {
           "linuxOnDemand": 0.10108,
@@ -191640,6 +191856,18 @@
           "windowsCud1yr": 0.334295,
           "windowsCud3yr": 0.286479
         },
+        "asia-east1": {
+          "linuxOnDemand": 0.234082,
+          "linuxSud": 0.234082,
+          "linuxPreemptible": 0.093632,
+          "linuxCud1yr": 0.154509,
+          "linuxCud3yr": 0.105356,
+          "windowsOnDemand": 0.418082,
+          "windowsSud": 0.418082,
+          "windowsPreemptible": 0.277632,
+          "windowsCud1yr": 0.338509,
+          "windowsCud3yr": 0.289356
+        },
         "us-west1": {
           "linuxOnDemand": 0.20216,
           "linuxSud": 0.20216,
@@ -191837,6 +192065,18 @@
           "windowsPreemptible": 0.550157,
           "windowsCud1yr": 0.66859,
           "windowsCud3yr": 0.572958
+        },
+        "asia-east1": {
+          "linuxOnDemand": 0.468163,
+          "linuxSud": 0.468163,
+          "linuxPreemptible": 0.187264,
+          "linuxCud1yr": 0.309018,
+          "linuxCud3yr": 0.210713,
+          "windowsOnDemand": 0.836163,
+          "windowsSud": 0.836163,
+          "windowsPreemptible": 0.555264,
+          "windowsCud1yr": 0.677018,
+          "windowsCud3yr": 0.578713
         },
         "us-west1": {
           "linuxOnDemand": 0.40432,
@@ -192036,6 +192276,18 @@
           "windowsCud1yr": 1.337179,
           "windowsCud3yr": 1.145915
         },
+        "asia-east1": {
+          "linuxOnDemand": 0.936326,
+          "linuxSud": 0.936326,
+          "linuxPreemptible": 0.374528,
+          "linuxCud1yr": 0.618035,
+          "linuxCud3yr": 0.421426,
+          "windowsOnDemand": 1.672326,
+          "windowsSud": 1.672326,
+          "windowsPreemptible": 1.110528,
+          "windowsCud1yr": 1.354035,
+          "windowsCud3yr": 1.157426
+        },
         "us-west1": {
           "linuxOnDemand": 0.80864,
           "linuxSud": 0.80864,
@@ -192233,6 +192485,18 @@
           "windowsPreemptible": 2.200627,
           "windowsCud1yr": 2.674358,
           "windowsCud3yr": 2.29183
+        },
+        "asia-east1": {
+          "linuxOnDemand": 1.872653,
+          "linuxSud": 1.872653,
+          "linuxPreemptible": 0.749056,
+          "linuxCud1yr": 1.23607,
+          "linuxCud3yr": 0.842851,
+          "windowsOnDemand": 3.344653,
+          "windowsSud": 3.344653,
+          "windowsPreemptible": 2.221056,
+          "windowsCud1yr": 2.70807,
+          "windowsCud3yr": 2.314851
         },
         "us-west1": {
           "linuxOnDemand": 1.61728,
@@ -192432,6 +192696,18 @@
           "windowsCud1yr": 4.011538,
           "windowsCud3yr": 3.437746
         },
+        "asia-east1": {
+          "linuxOnDemand": 2.808979,
+          "linuxSud": 2.808979,
+          "linuxPreemptible": 1.123584,
+          "linuxCud1yr": 1.854106,
+          "linuxCud3yr": 1.264277,
+          "windowsOnDemand": 5.016979,
+          "windowsSud": 5.016979,
+          "windowsPreemptible": 3.331584,
+          "windowsCud1yr": 4.062106,
+          "windowsCud3yr": 3.472277
+        },
         "us-west1": {
           "linuxOnDemand": 2.42592,
           "linuxSud": 2.42592,
@@ -192629,6 +192905,18 @@
           "windowsPreemptible": 4.401254,
           "windowsCud1yr": 5.348717,
           "windowsCud3yr": 4.583661
+        },
+        "asia-east1": {
+          "linuxOnDemand": 3.745306,
+          "linuxSud": 3.745306,
+          "linuxPreemptible": 1.498112,
+          "linuxCud1yr": 2.472141,
+          "linuxCud3yr": 1.685702,
+          "windowsOnDemand": 6.689306,
+          "windowsSud": 6.689306,
+          "windowsPreemptible": 4.442112,
+          "windowsCud1yr": 5.416141,
+          "windowsCud3yr": 4.629702
         },
         "us-west1": {
           "linuxOnDemand": 3.23456,
